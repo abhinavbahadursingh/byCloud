@@ -60,7 +60,7 @@ export const Experience = () => {
           curvePoints[2].z
         ),
         title: "_____",
-        subtitle: `Sabse phele to... A very very very special walla happy birthday...Bhot acche se maje krnaa...ek chotu sa suggestion..apne bestu's ko bula lena night stay ke liye alg hi maja aayega..`,
+        subtitle: `Sabse phele to... A very very very special walla happy birthday...Bhot acche se maje krnaa...`,
       },
       {
         cameraRailDist: -1,
