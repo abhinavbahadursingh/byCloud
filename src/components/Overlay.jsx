@@ -44,7 +44,7 @@ export const Overlay = () => {
       )}
 
       <div className={`outro ${end ? "outro--appear" : ""}`}>
-        <pre className="outro__text">{`Bass this was all...I hope you liked it...and it would had made your birthday a little more special...\n Once Again wish you a very specail happy birthday.. \n and bass last pakkaa....keep smiling yarr..just smile...❤️✨`}
+        <pre className="outro__text">{`Bass all this end here... \n I hope you liked it...and it would had made your birthday a little more special...\n Once Again wish you a very specail happy birthday.. \n and bass last pakkaa....keep smiling yarr..just smile...❤️✨`}
         </pre>
       </div>
     </div>
