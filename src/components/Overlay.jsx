@@ -29,7 +29,7 @@ export const Overlay = () => {
           </h1>
 
           <p className="intro__scroll">
-            <pre>            Scroll to begin the journey...aur haan... advance me happy birthday..✨ 
+            <pre>            Scroll to begin the journey...thoda slow scroll krna..aur haan... advance me happy birthday..✨ 
             iff accha lage to please don't forget to smile...
             </pre>
           </p>
